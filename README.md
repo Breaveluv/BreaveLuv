@@ -25,7 +25,7 @@ Tập trung thiết kế **RESTful API**, **kiến trúc Microservices** và xâ
 
 ### ⚙️ Năng lực & Định hướng Backend
 - **API & Kiến trúc:** Xây dựng RESTful API theo mô hình Layered / Microservices, tích hợp Service Discovery & Config Server
-- **Cơ sở dữ liệu:** Thiết kế lược đồ quan hệ (ERD), viết truy vấn SQL, làm việc với ORM (JPA / Hibernate)
+- **Cơ sở dữ liệu:** Thiết kế lược đồ quan hệ (ERD), viết truy vấn SQL, làm việc với ORM (Spring Data JPA / Hibernate)
 - **Triển khai & Công cụ:** Đóng gói dịch vụ với Docker, quản lý build bằng Gradle/Maven, kiểm thử API với Postman và quản lý mã nguồn với Git
 
 ---
@@ -45,6 +45,7 @@ Tập trung thiết kế **RESTful API**, **kiến trúc Microservices** và xâ
 **Cơ sở dữ liệu, DevOps & Công cụ**
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" />
@@ -60,13 +61,4 @@ Tập trung thiết kế **RESTful API**, **kiến trúc Microservices** và xâ
 | :--- | :--- | :--- |
 | [**UNIGIG**](https://github.com/Breaveluv/UNIGIG) | Nền tảng web kết nối công việc bán thời gian / freelance phát triển trên nền **Java Backend**, xây dựng hệ thống API nghiệp vụ và đóng gói triển khai bằng **Docker**. | `Java` `Docker` `REST API` `JavaScript` |
 | [**OJT MusicApp**](https://github.com/Breaveluv/OJT_MusicApp) | Ứng dụng nghe nhạc full-stack thực hiện trong kỳ OJT, xây dựng dịch vụ `server` xử lý dữ liệu & API kết nối với giao diện client viết bằng TypeScript. | `TypeScript` `Node.js` `REST API` `Vite` |
-| [**Microservices Config**](https://github.com/Breaveluv/microservices-config) | Kho quản lý cấu hình tập trung (Centralized Configuration) hỗ trợ đồng bộ môi trường và tách biệt cấu hình cho các dịch vụ Backend theo kiến trúc Microservices. | `Spring Cloud Config` `Microservices` `Git` |
-
----
-
-### 📊 Thống kê GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Breaveluv&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Breaveluv&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+| [**TienTienToiYEu**](https://github.com/Breaveluv/TienTienToiYEu) | Hệ thống quản lý thanh niên (*TienTienYouthManagement*) xây dựng với **Spring Boot & JPA**, tích hợp **Spring AI (OpenAI)**, đọc/xuất tài liệu Excel & PDF (Apache POI, PDFBox) và đóng gói bằng **Docker**. | `Java 17` `Spring Boot` `Spring AI` `MySQL/PostgreSQL` `Docker` |
