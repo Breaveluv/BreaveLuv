@@ -4,8 +4,6 @@
 
 ### Sinh viên CNTT @ PTIT • Intern Backend Developer
 
-Tập trung thiết kế **RESTful API**, **kiến trúc Microservices** và xây dựng hệ thống Backend ổn định với **Java & Spring Boot**.
-
 [![GitHub](https://img.shields.io/badge/GitHub-Breaveluv-181717?style=flat-square&logo=github)](https://github.com/Breaveluv)
 <!-- Bỏ comment và thay link của bạn nếu muốn hiển thị thêm -->
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kết_nối-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-username) -->
