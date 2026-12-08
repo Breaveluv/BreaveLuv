@@ -28,6 +28,12 @@
 
 ---
 
+### 🌐 Ngoại ngữ
+- 🇬🇧 **Tiếng Anh:** Giao tiếp cơ bản, đọc hiểu tốt tài liệu kỹ thuật (Documentation, API Specs, Stack Overflow) và viết commit/PR bằng tiếng Anh
+- 🇯🇵 **Tiếng Nhật:** Giao tiếp cơ bản (trình độ sơ cấp N4), có thể đọc hiểu các tài liệu, thuật ngữ IT cơ bản và trao đổi trong môi trường làm việc BrSE / Offshoring
+
+---
+
 ### 🛠️ Backend Tech Stack
 
 **Ngôn ngữ & Framework**
