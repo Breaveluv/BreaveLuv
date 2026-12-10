@@ -50,7 +50,9 @@
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" />
   <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
@@ -63,6 +65,7 @@
 
 | Dự án | Kiến trúc & Điểm nổi bật | Công nghệ |
 | :--- | :--- | :--- |
+| [**JP-VN Translate / 日越翻訳**](https://github.com/Breaveluv/VN-JPN-Trans) <br> ([Demo Online](https://vn-jpn-trans.nam-bule12.workers.dev)) | Hệ thống phiên dịch hội thoại **Nhật ↔ Việt thời gian thực** trên trình duyệt: ghi âm chia đoạn, phụ đề song ngữ 2 cấp (`< 2s` bản tạm, `< 4s` bản chốt) đồng bộ qua **WebSocket**, gọi video **WebRTC P2P / Daily SDK**, đọc bản dịch (**TTS**), lưu/xuất transcript `.txt`, trợ lý giải thích Keigo song ngữ và dịch tài liệu đối tác (`.docx`/`.xlsx`/`.pdf`) kèm Glossary. Đóng gói **Docker Compose + MongoDB** và triển khai demo 24/7 trên **Cloudflare Workers (SQLite)**. | `Java 17` `Spring Boot` `WebSocket` `WebRTC` `MongoDB` `Docker` `Cloudflare Workers` |
 | [**UNIGIG**](https://github.com/Breaveluv/UNIGIG) | Nền tảng web kết nối công việc bán thời gian / freelance phát triển trên nền **Java Backend**, xây dựng hệ thống API nghiệp vụ và đóng gói triển khai bằng **Docker**. | `Java` `Docker` `REST API` `JavaScript` |
 | [**OJT MusicApp**](https://github.com/Breaveluv/OJT_MusicApp) | Ứng dụng nghe nhạc full-stack thực hiện trong kỳ OJT, xây dựng dịch vụ `server` xử lý dữ liệu & API kết nối với giao diện client viết bằng TypeScript. | `TypeScript` `Node.js` `REST API` `Vite` |
 | [**TienTienToiYEu**](https://github.com/Breaveluv/TienTienToiYEu) | Hệ thống quản lý thanh niên (*TienTienYouthManagement*) xây dựng với **Spring Boot & JPA**, tích hợp **Spring AI (OpenAI)**, đọc/xuất tài liệu Excel & PDF (Apache POI, PDFBox) và đóng gói bằng **Docker**. | `Java 17` `Spring Boot` `Spring AI` `MySQL/PostgreSQL` `Docker` |
